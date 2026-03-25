@@ -1,0 +1,38 @@
+# ============================================================
+# Mini Project 01 — Operation Ledger-Mind
+# Configuration (Single Source of Truth)
+# ============================================================
+
+# LLM Provider (for RAG answer generation)
+llm_provider: "groq"
+llm_model: "llama-3.1-8b-instant"
+temperature: 0.3
+max_tokens: 1024
+request_timeout: 30
+
+# Text Embeddings (for dense vector search)
+text_emb_provider: "sbert"
+text_emb_model: "sentence-transformers/all-MiniLM-L6-v2"
+normalize_embeddings: true
+
+# Cross-Encoder Reranker
+reranker_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+
+# Chunking (from Notebook 01)
+chunk_size: 1500
+chunk_overlap: 200
+
+# Retrieval
+similarity_top_k: 20
+rerank_top_n: 10
+final_top_k: 5
+alpha: 0.5           # 0 = pure BM25, 1 = pure vector
+bm25_weight: 0.5
+dense_weight: 0.5
+
+# Weaviate
+weaviate_collection: "UberAnnualReport"
+
+# Paths (relative to notebooks/)
+data_root: "../data"
+artifacts_root: "../artifacts"
