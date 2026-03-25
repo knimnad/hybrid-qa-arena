@@ -59,8 +59,8 @@ coverage.xml
 # Environment variables
 .env
 .env.*
-mini_project_1/.env
-mini_project_1/.env.*
+hybrid_qa_arena/.env
+hybrid_qa_arena/.env.*
 
 # Data and model outputs
 *.log
@@ -82,7 +82,7 @@ mini_project_1/.env.*
 
 # Model checkpoints and adapters
 notebooks/outputs/
-mini_project_1/notebooks/outputs/
+hybrid_qa_arena/notebooks/outputs/
 
 # OS files
 .DS_Store

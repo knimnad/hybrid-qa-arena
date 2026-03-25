@@ -16,9 +16,9 @@ This project explores modern information retrieval (IR) techniques for question 
 ## Repository Structure
 
 ```
-mini_project_1/
+hybrid_qa_arena/
 ├── requirements.txt           # Python dependencies
-├── data/                     # Datasets and evaluation results
+├── data/                      # Datasets and evaluation results
 │   ├── evaluation_results.jsonl
 │   ├── evaluation_summary.json
 │   ├── golden_test_set.jsonl
@@ -26,12 +26,12 @@ mini_project_1/
 │   ├── librarian_results.jsonl
 │   ├── qa_progress.jsonl
 │   └── train.jsonl
-├── notebooks/                # Jupyter notebooks for each stage
+├── notebooks/                 # Jupyter notebooks for each stage
 │   ├── 01_data_factory.ipynb         # Data preparation
 │   ├── 02_finetuning_intern.ipynb    # Adapter fine-tuning
 │   ├── 03_rag_librarian.ipynb        # Retrieval-Augmented Generation
 │   ├── 04_evaluation_arena.ipynb     # Evaluation and analysis
-│   └── outputs/              # Model checkpoints and adapter files
+│   └── outputs/               # Model checkpoints and adapter files
 │       └── uber_intern_adapter/
 │           ├── adapter_config.json
 │           ├── adapter_model.safetensors
